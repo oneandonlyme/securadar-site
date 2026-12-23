@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" role="img" aria-labelledby="t d">
+<title id="t">SecuRadar 구성도</title>
+<desc id="d">공식 공지·기관 발표·언론 보도·피드를 수집해 AI 단계를 거쳐 내부 저장소에 둔다. 이 저장소의 내보내기 코드가 내부 저장소를 읽기 전용으로 읽어 허용한 필드만 공개 JSON으로 만들고, Next.js가 정적 사이트로 빌드한다. 정기 게시가 검사를 통과한 결과를 securadar.co.kr에 올린다.</desc>
+<style>
+text{font-family:'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Noto Sans CJK KR',sans-serif;font-size:15px;fill:#57606a}
+.h{font-size:16.5px;font-weight:700;fill:#1f2937} .l{font-size:18px;font-weight:700;fill:#1f2937} .i{fill:#1f2937}
+.a{stroke:#57606a;stroke-width:1.7;fill:none} .read{stroke-dasharray:6 4} .ops{stroke:#1f9490;stroke-dasharray:2 4}
+</style>
+<defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#57606a"/></marker><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f9490"/></marker></defs>
+<rect x=".5" y=".5" width="1199" height="639" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+<text class="l" x="24" y="38">① 원천</text>
+<text class="l" x="254" y="38">② 수집·가공</text>
+<text class="l" x="534" y="38">③ 저장</text>
+<text class="l" x="712" y="38">④ 선별·빌드</text>
+<text class="l" x="980" y="38">⑤ 공개</text>
+<rect x="24" y="60" width="200" height="96" rx="8" fill="#f3f4f6" stroke="#8a94a3" stroke-width="1.4"/>
+<text class="h" x="36" y="85">공식 취약점 공지</text>
+<text x="36" y="108">KISA · CISA · CERT/CC</text>
+<text x="36" y="129">벤더 보안 권고</text>
+<rect x="24" y="172" width="200" height="96" rx="8" fill="#f3f4f6" stroke="#8a94a3" stroke-width="1.4"/>
+<text class="h" x="36" y="197">기관 발표·언론 보도</text>
+<text x="36" y="220">금융당국 · 금융회사</text>
+<text x="36" y="241">국내외 언론</text>
+<rect x="24" y="284" width="200" height="96" rx="8" fill="#f3f4f6" stroke="#8a94a3" stroke-width="1.4"/>
+<text class="h" x="36" y="309">보안 매체 피드</text>
+<text x="36" y="332">보안 매체 · 보안 기업</text>
+<text x="36" y="353">뉴스 검색</text>
+<rect x="24" y="396" width="200" height="96" rx="8" fill="#f3f4f6" stroke="#8a94a3" stroke-width="1.4"/>
+<text class="h" x="36" y="421">AI·기술 피드</text>
+<text x="36" y="444">모델 · 연구 · 산업</text>
+<text x="36" y="465">정책 · 뉴스 검색</text>
+<rect x="254" y="60" width="250" height="96" rx="8" fill="#eaf2ff" stroke="#3b78d8" stroke-width="1.4"/>
+<text class="h" x="266" y="85">취약점 모니터링</text>
+<text x="266" y="108">CVSS · EPSS · KEV 보강</text>
+<rect x="262" y="122" width="234" height="26" rx="5" fill="#fdeceb" stroke="#d9584c"/><text class="i" x="270" y="140">AI 분석 → 별도 AI 검토</text>
+<path class="a " d="M224 108H252" marker-end="url(#m)"/>
+<path class="a " d="M504 108H532" marker-end="url(#m)"/>
+<rect x="254" y="172" width="250" height="96" rx="8" fill="#eaf2ff" stroke="#3b78d8" stroke-width="1.4"/>
+<text class="h" x="266" y="197">금융권 사고 모니터링</text>
+<text x="266" y="220">사건 단위로 통합</text>
+<rect x="262" y="234" width="234" height="26" rx="5" fill="#fdeceb" stroke="#d9584c"/><text class="i" x="270" y="252">AI 조사 → 대조 → 요약</text>
+<path class="a " d="M224 220H252" marker-end="url(#m)"/>
+<path class="a " d="M504 220H532" marker-end="url(#m)"/>
+<rect x="254" y="284" width="250" height="96" rx="8" fill="#eaf2ff" stroke="#3b78d8" stroke-width="1.4"/>
+<text class="h" x="266" y="309">보안 데일리 제작</text>
+<text x="266" y="332">날짜별 회차 발행</text>
+<rect x="262" y="346" width="234" height="26" rx="5" fill="#fdeceb" stroke="#d9584c"/><text class="i" x="270" y="364">AI 취재 → 대조 → 편집</text>
+<path class="a " d="M224 332H252" marker-end="url(#m)"/>
+<path class="a " d="M504 332H532" marker-end="url(#m)"/>
+<rect x="254" y="396" width="250" height="96" rx="8" fill="#eaf2ff" stroke="#3b78d8" stroke-width="1.4"/>
+<text class="h" x="266" y="421">AI·기술 동향 제작</text>
+<text x="266" y="444">날짜별 회차 발행</text>
+<rect x="262" y="458" width="234" height="26" rx="5" fill="#fdeceb" stroke="#d9584c"/><text class="i" x="270" y="476">AI 취재 → 대조 → 편집</text>
+<path class="a " d="M224 444H252" marker-end="url(#m)"/>
+<path class="a " d="M504 444H532" marker-end="url(#m)"/>
+<rect x="534" y="60" width="140" height="432" rx="8" fill="#fff6e0" stroke="#c98a1b" stroke-width="1.4"/>
+<text class="h" x="546" y="85">내부 저장소</text>
+<text x="546" y="108">공지·점수 DB</text>
+<text x="546" y="129">사고 기록</text>
+<text x="546" y="150">다이제스트 본문</text>
+<text x="546" y="171">AI 분석·검토</text>
+<text x="546" y="192">발송 이력</text>
+<rect x="700" y="60" width="254" height="432" rx="10" fill="#faf8ff" stroke="#7d5fd3" stroke-width="2" stroke-dasharray="7 4"/><text class="h" x="712" y="84" style="fill:#7d5fd3">이 저장소의 범위</text>
+<rect x="712" y="98" width="230" height="120" rx="8" fill="#f1ecfd" stroke="#7d5fd3" stroke-width="1.4"/>
+<text class="h" x="724" y="123">공개 데이터 내보내기</text>
+<text x="724" y="146">exporter/</text>
+<text x="724" y="167">허용한 필드만 통과</text>
+<text x="724" y="188">내부 경로·식별자 차단</text>
+<rect x="712" y="250" width="230" height="78" rx="8" fill="#f1ecfd" stroke="#7d5fd3" stroke-width="1.4"/>
+<text class="h" x="724" y="275">공개 JSON</text>
+<text x="724" y="298">data/*.json 5개</text>
+<rect x="712" y="360" width="230" height="120" rx="8" fill="#f1ecfd" stroke="#7d5fd3" stroke-width="1.4"/>
+<text class="h" x="724" y="385">정적 사이트 빌드</text>
+<text x="724" y="408">src/ · Next.js</text>
+<text x="724" y="429">검색·필터는 브라우저</text>
+<text x="724" y="450">결과: out/ (HTML)</text>
+<path class="a read" d="M674 158H710" marker-end="url(#m)"/>
+<path class="a " d="M827 218V248" marker-end="url(#m)"/>
+<path class="a " d="M827 328V358" marker-end="url(#m)"/>
+<rect x="980" y="60" width="196" height="268" rx="8" fill="#f1ecfd" stroke="#7d5fd3" stroke-width="1.4"/>
+<text class="h" x="992" y="85">SecuRadar</text>
+<text x="992" y="108">securadar.co.kr</text>
+<rect x="992" y="124" width="172" height="38" rx="6" fill="#ffffff" stroke="#7d5fd3"/><text class="i" x="1006" y="148">취약점 공지</text>
+<rect x="992" y="172" width="172" height="38" rx="6" fill="#ffffff" stroke="#7d5fd3"/><text class="i" x="1006" y="196">금융권 사고 이력</text>
+<rect x="992" y="220" width="172" height="38" rx="6" fill="#ffffff" stroke="#7d5fd3"/><text class="i" x="1006" y="244">보안 데일리</text>
+<rect x="992" y="268" width="172" height="38" rx="6" fill="#ffffff" stroke="#7d5fd3"/><text class="i" x="1006" y="292">AI·기술 동향</text>
+<rect x="980" y="384" width="196" height="96" rx="8" fill="#e4f6f5" stroke="#1f9490" stroke-width="1.4"/>
+<text class="h" x="992" y="409">정기 게시</text>
+<text x="992" y="432">검사 통과분만 배포</text>
+<text x="992" y="453">배포 후 화면 점검</text>
+<path class="a " d="M942 432H978" marker-end="url(#m)"/>
+<path class="a " d="M1078 384V330" marker-end="url(#m)"/>
+<rect x="24" y="532" width="480" height="84" rx="8" fill="#e4f6f5" stroke="#1f9490" stroke-width="1.4"/>
+<text class="h" x="36" y="557">운영 점검</text>
+<text x="36" y="580">발송 누락 · 점수 정합성 · 게시 결과를 확인하고 이상만 보고</text>
+<rect x="534" y="532" width="140" height="84" rx="8" fill="#e8f7ee" stroke="#2f9e62" stroke-width="1.4"/>
+<text class="h" x="546" y="557">메신저 알림</text>
+<text x="546" y="580">새 공지·보고</text>
+<path class="a " d="M604 492V530" marker-end="url(#m)"/>
+<path class="a ops" d="M379 532V494" marker-end="url(#o)"/>
+<rect x="712" y="538" width="15" height="15" rx="3" fill="#f3f4f6" stroke="#8a94a3" stroke-width="1.4"/><text class="i" x="734" y="551">원천</text>
+<rect x="828" y="538" width="15" height="15" rx="3" fill="#eaf2ff" stroke="#3b78d8" stroke-width="1.4"/><text class="i" x="850" y="551">수집·가공</text>
+<rect x="944" y="538" width="15" height="15" rx="3" fill="#fdeceb" stroke="#d9584c" stroke-width="1.4"/><text class="i" x="966" y="551">AI 단계</text>
+<rect x="1060" y="538" width="15" height="15" rx="3" fill="#fff6e0" stroke="#c98a1b" stroke-width="1.4"/><text class="i" x="1082" y="551">저장</text>
+<rect x="712" y="566" width="15" height="15" rx="3" fill="#e8f7ee" stroke="#2f9e62" stroke-width="1.4"/><text class="i" x="734" y="579">알림</text>
+<rect x="828" y="566" width="15" height="15" rx="3" fill="#f1ecfd" stroke="#7d5fd3" stroke-width="1.4"/><text class="i" x="850" y="579">선별·공개</text>
+<rect x="944" y="566" width="15" height="15" rx="3" fill="#e4f6f5" stroke="#1f9490" stroke-width="1.4"/><text class="i" x="966" y="579">운영</text>
+<path class="a " d="M712 606H746" marker-end="url(#m)"/>
+<text class="i" x="754" y="611">데이터 흐름</text>
+<path class="a read" d="M872 606H906" marker-end="url(#m)"/>
+<text class="i" x="914" y="611">읽기 전용</text>
+<path class="a ops" d="M1016 606H1050" marker-end="url(#o)"/>
+<text class="i" x="1058" y="611">점검</text>
+</svg>
