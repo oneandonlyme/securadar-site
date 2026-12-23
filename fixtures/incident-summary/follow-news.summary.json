@@ -1,0 +1,16 @@
+{
+ "schema": 1,
+ "stem": "2026-12-11_0800",
+ "events": [
+  {
+   "domain": "incident",
+   "subject": "가상은행",
+   "event_type": "data_leak",
+   "period": "2026-12",
+   "news": [
+    "유출 규모를 1500명으로 정정(은행 발표)",
+    "추가 유출 여부 조사 중"
+   ]
+  }
+ ]
+}

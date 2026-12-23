@@ -1,0 +1,43 @@
+{
+  "name": "securadar",
+  "version": "0.1.0",
+  "private": true,
+  "description": "SecuRadar: 취약점 공지·금융권 사고 공개 정적 사이트",
+  "license": "MIT",
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "scripts": {
+    "export:data": "${PYTHON:-python3} exporter/export_data.py",
+    "export:dry-run": "${PYTHON:-python3} exporter/export_data.py --dry-run",
+    "test:exporter": "${PYTHON:-python3} -m unittest discover -s exporter/tests -b",
+    "test:site": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --test src/lib/incidentFilter.test.mjs src/lib/calendar.test.mjs src/lib/incidentDeck.test.mjs src/lib/seo.test.mjs src/lib/contrast.test.mjs",
+    "dev": "next dev",
+    "build": "next build",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "site": "bash scripts/build-site.sh",
+    "serve": "${PYTHON:-python3} scripts/serve_out.py 4173"
+  },
+  "dependencies": {
+    "next": "15.5.29",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "3.3.7",
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/node": "24.19.2",
+    "@types/react": "19.3.1",
+    "@types/react-dom": "19.3.0",
+    "eslint": "9.39.5",
+    "eslint-config-next": "15.5.29",
+    "tailwindcss": "4.3.5",
+    "typescript": "5.9.3"
+  },
+  "overrides": {
+    "next": {
+      "postcss": "^8.5.35"
+    }
+  }
+}

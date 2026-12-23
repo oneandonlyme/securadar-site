@@ -1,0 +1,61 @@
+{
+ "schema": 1,
+ "stem": "2026-12-12_0800",
+ "events": [
+  {
+   "domain": "incident",
+   "subject": "가상은행",
+   "event_type": "data_leak",
+   "period": "2026-12",
+   "case_title": "가상은행, 예시 웹 시스템 해킹",
+   "slots": {
+    "target": [
+     "가상은행 예시 웹 시스템(예시 데이터)"
+    ],
+    "scale": [
+     "고객 3명(은행 설명)"
+    ],
+    "damage": [
+     "유출 항목 공개되지 않음"
+    ],
+    "path": [
+     "외부 해킹(보도)"
+    ],
+    "response": [
+     "자체 조사 중(보도)"
+    ]
+   },
+   "news": [
+    "예시 웹 시스템 해킹 보도"
+   ]
+  },
+  {
+   "domain": "incident",
+   "subject": "가상은행",
+   "event_type": "data_leak",
+   "period": "2026-12",
+   "case": "2026-11-mid",
+   "case_title": "가상은행, 이전 사고로 7명 정보 유출도 보도",
+   "slots": {
+    "target": [
+     "가상은행(예시 데이터)"
+    ],
+    "scale": [
+     "7명(고객 3명·직원 4명)"
+    ],
+    "damage": [
+     "예시 문서(보도)"
+    ],
+    "path": [
+     "공개되지 않음"
+    ],
+    "response": [
+     "당국 신고(보도)"
+    ]
+   },
+   "news": [
+    "이전 사고로 7명 정보 유출(보도)"
+   ]
+  }
+ ]
+}

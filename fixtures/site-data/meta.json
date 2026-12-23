@@ -1,0 +1,15 @@
+{
+ "schema": 1,
+ "generated_at": "2026-01-15T09:00:00+09:00",
+ "counts": {
+  "vulns": 3,
+  "incident_cases": 9,
+  "incident_entries": 16,
+  "analyses": 3
+ },
+ "vuln_sources": [
+  {"id": "example-a", "name": "예시 기관 A"},
+  {"id": "example-b", "name": "예시 기관 B"}
+ ],
+ "vuln_since": "2026-01-13T14:30:00+09:00"
+}

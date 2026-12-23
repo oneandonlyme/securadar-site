@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "stem": "2026-12-10_0800",
+ "events": [
+  {
+   "domain": "incident",
+   "subject": "가상은행",
+   "event_type": "data_leak",
+   "period": "2026-12",
+   "summary": "가상은행은 9일 인터넷뱅킹 외부 접근으로 고객 1200명의 이름·연락처·계좌번호가 유출됐다고 밝힘",
+   "slots": {
+    "target": ["가상은행 인터넷뱅킹(예시 데이터)"],
+    "scale": ["고객 1200명"],
+    "damage": ["이름·연락처·계좌번호"],
+    "path": ["공개되지 않음"]
+   }
+  },
+  {
+   "domain": "regulation",
+   "subject": "가상카드",
+   "event_type": "sanction",
+   "period": "2026-12",
+   "summary": "가상 당국은 9일 가상카드에 과징금 1억원과 시정명령을 내렸다고 밝힘",
+   "slots": {
+    "target": ["가상카드(예시 데이터)"],
+    "regulator": ["가상 당국 2026.12.09. 과징금 1억원·시정명령"]
+   }
+  }
+ ]
+}

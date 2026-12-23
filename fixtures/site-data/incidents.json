@@ -1,0 +1,836 @@
+{
+ "schema": 1,
+ "generated_at": "2026-01-15T09:00:00+09:00",
+ "registry": {
+  "updated": "2026-01-15",
+  "coverage": "[예시 데이터] 2026-01-01 ~ 2026-01-15 공개 건"
+ },
+ "cases": [
+  {
+   "id": "inc-reg-example-0001",
+   "title": "[예시 데이터] 가상은행 인터넷뱅킹 접속 장애(기준 데이터)",
+   "sector": "은행",
+   "type": "서비스 장애",
+   "types": [
+    "서비스 장애",
+    "제재"
+   ],
+   "scope": "국내 금융",
+   "first_date": "2026-01-14",
+   "last_date": "2026-01-15",
+   "first_reported": "2026-01-14",
+   "first_reported_by": "예시 신문 A",
+   "entries": [
+    {
+     "id": "reg-example-0001",
+     "origin": "registry",
+     "tag": "",
+     "title": "[예시 데이터] 가상은행 인터넷뱅킹 접속 장애(기준 데이터)",
+     "summary": "",
+     "impact": "",
+     "facts": [
+      {
+       "label": "대상",
+       "text": "가상은행"
+      },
+      {
+       "label": "규모",
+       "text": "예시 데이터입니다. 약 2시간 접속 장애(가상)"
+      },
+      {
+       "label": "당국 조치",
+       "text": "예시 데이터입니다. 가상 당국 현장점검(보도)"
+      }
+     ],
+     "occurred_at": "2026-01-14",
+     "recognized_at": null,
+     "announced_at": "2026-01-14",
+     "basis": "institution",
+     "basis_label": "기관 공지 포함",
+     "verification": "공식",
+     "source_checked_at": "2026-01-15",
+     "source_check_result": "수정",
+     "event_key": "incident|가상은행|outage|2026-01",
+     "follow_up": false,
+     "reported_on": null,
+     "case": null,
+     "news": null,
+     "sources": [
+      {
+       "name": "가상은행 공지",
+       "url": "https://bank.example/notice/0001",
+       "kind": "institution",
+       "label": "기관 공지"
+      }
+     ],
+     "type": "서비스 장애"
+    },
+    {
+     "id": "reg-example-0005",
+     "origin": "registry",
+     "tag": "",
+     "title": "[예시 데이터] 가상 당국, 가상은행에 과태료 부과",
+     "summary": "",
+     "impact": "",
+     "facts": [
+      {
+       "label": "당국 조치",
+       "text": "예시 데이터입니다. 과태료 부과(가상)"
+      }
+     ],
+     "occurred_at": null,
+     "recognized_at": null,
+     "announced_at": "2026-01-15",
+     "basis": "authority",
+     "basis_label": "당국 원문 포함",
+     "verification": "공식",
+     "source_checked_at": null,
+     "source_check_result": null,
+     "event_key": "regulation|가상은행|sanction|2026-01",
+     "follow_up": true,
+     "reported_on": null,
+     "case": null,
+     "news": null,
+     "sources": [
+      {
+       "name": "예시 당국 보도자료",
+       "url": "https://authority.example/press/0002",
+       "kind": "authority",
+       "label": "당국 발표"
+      }
+     ],
+     "type": "제재"
+    },
+    {
+     "id": "example-0001-2",
+     "origin": "monitor",
+     "tag": "후속",
+     "title": "[예시 데이터] 가상은행 접속 장애 복구 완료",
+     "summary": "예시 데이터입니다. 가상은행이 장애 복구를 알렸다는 가상의 후속 보고입니다.",
+     "impact": "예시 데이터입니다.",
+     "facts": [],
+     "occurred_at": "2026-01-14",
+     "recognized_at": "2026-01-14",
+     "announced_at": "2026-01-14",
+     "basis": "authority",
+     "basis_label": "당국 원문 포함",
+     "verification": null,
+     "source_checked_at": null,
+     "source_check_result": null,
+     "event_key": "incident|가상은행|outage|2026-01",
+     "follow_up": true,
+     "reported_on": "2026-01-14",
+     "case": null,
+     "news": null,
+     "sources": [
+      {
+       "name": "예시 당국 보도자료",
+       "url": "https://authority.example/press/0001",
+       "kind": "authority",
+       "label": "당국 발표"
+      }
+     ],
+     "type": "서비스 장애"
+    },
+    {
+     "id": "example-0001-1",
+     "origin": "monitor",
+     "tag": "중요",
+     "title": "[예시 데이터] 가상은행 인터넷뱅킹 접속 장애",
+     "summary": "예시 데이터입니다. 가상은행의 인터넷뱅킹이 약 2시간 동안 접속되지 않았다는 가상의 보고입니다.",
+     "impact": "예시 데이터입니다. 가상은행은 원인을 조사하고 있다고 가정합니다.",
+     "facts": [],
+     "occurred_at": null,
+     "recognized_at": null,
+     "announced_at": null,
+     "basis": "institution",
+     "basis_label": "기관 공지 포함",
+     "verification": null,
+     "source_checked_at": null,
+     "source_check_result": null,
+     "event_key": "incident|가상은행|outage|2026-01",
+     "follow_up": false,
+     "reported_on": "2026-01-13",
+     "case": null,
+     "news": null,
+     "sources": [
+      {
+       "name": "가상은행 공지",
+       "url": "https://bank.example/notice/0001",
+       "kind": "institution",
+       "label": "기관 공지"
+      },
+      {
+       "name": "예시 신문 A",
+       "url": "https://news-a.example/article/0001",
+       "kind": "media",
+       "label": "보도"
+      }
+     ],
+     "type": "서비스 장애"
+    }
+   ]
+  },
+  {
+   "id": "inc-example-0009-1",
+   "title": "[예시 데이터] 가상페이 결제 앱 해킹으로 고객 정보 유출",
+   "sector": "전자금융·결제",
+   "type": "정보 유출",
+   "types": [
+    "정보 유출"
+   ],
+   "scope": "국내 금융",
+   "first_reported": "2026-01-13",
+   "first_reported_by": "예시 신문 A",
+   "first_date": "2026-01-13",
+   "last_date": "2026-01-14",
+   "entries": [
+    {
+     "id": "example-0010-1",
+     "origin": "monitor",
+     "tag": "후속",
+     "title": "[예시 데이터] 가상페이 결제 앱 해킹으로 고객 정보 유출",
+     "summary": "예시 데이터입니다. 가상페이는 피해 고객이 300명으로 확인됐다고 밝힘(가상 회사 설명)",
+     "impact": "",
+     "facts": [
+      {
+       "label": "대상",
+       "text": "예시 데이터입니다. 가상페이 결제 앱(가상)"
+      },
+      {
+       "label": "규모",
+       "text": "고객 300명(가상 회사 설명)"
+      },
+      {
+       "label": "피해 내용",
+       "text": "이름·휴대전화 번호(가상)"
+      },
+      {
+       "label": "경로·주체",
+       "text": "로그인 서버 외부 침입(보도)"
+      }
+     ],
+     "occurred_at": "2026-01-12",
+     "recognized_at": null,
+     "announced_at": null,
+     "basis": "media_multi",
+     "basis_label": "독립 보도 2건 이상",
+     "verification": null,
+     "source_checked_at": null,
+     "source_check_result": null,
+     "event_key": "incident|가상페이|data_leak|2026-01",
+     "follow_up": true,
+     "reported_on": "2026-01-14",
+     "case": null,
+     "news": [
+      "피해 고객 300명으로 확인(가상 회사 설명)"
+     ],
+     "sources": [
+      {
+       "name": "예시 신문 A",
+       "url": "https://news-a.example/article/0010",
+       "kind": "media",
+       "label": "보도"
+      },
+      {
+       "name": "예시 방송 B",
+       "url": "https://news-b.example/story/0010",
+       "kind": "media",
+       "label": "보도"
+      }
+     ],
+     "type": "정보 유출"
+    },
+    {
+     "id": "example-0009-1",
+     "origin": "monitor",
+     "tag": "중요",
+     "title": "[예시 데이터] 가상페이 결제 앱 접속 장애·해킹 의심 보도",
+     "summary": "예시 데이터입니다. 가상페이 결제 앱에 접속 장애와 외부 침입 의심이 처음 보도되고 서비스가 일시 중단됨",
+     "impact": "",
+     "facts": [
+      {
+       "label": "대상",
+       "text": "예시 데이터입니다. 가상페이 결제 앱(가상)"
+      },
+      {
+       "label": "피해 내용",
+       "text": "결제 앱 접속 장애(가상)"
+      },
+      {
+       "label": "경로·주체",
+       "text": "외부 침입 의심(보도)"
+      }
+     ],
+     "occurred_at": "2026-01-12",
+     "recognized_at": null,
+     "announced_at": null,
+     "basis": "media_multi",
+     "basis_label": "독립 보도 2건 이상",
+     "verification": null,
+     "source_checked_at": null,
+     "source_check_result": null,
+     "event_key": "incident|가상페이|data_leak|2026-01",
+     "follow_up": false,
+     "reported_on": "2026-01-13",
+     "case": null,
+     "news": [
+      "결제 앱 접속 장애와 해킹 의심 첫 보도(가상)",
+      "서비스 일시 중단(가상)"
+     ],
+     "sources": [
+      {
+       "name": "예시 신문 A",
+       "url": "https://news-a.example/article/0010",
+       "kind": "media",
+       "label": "보도"
+      },
+      {
+       "name": "예시 신문 C",
+       "url": "https://news-c.example/a/0009",
+       "kind": "media",
+       "label": "보도"
+      }
+     ],
+     "type": "정보 유출"
+    }
+   ]
+  },
+  {
+   "id": "inc-example-0010-1-2025-12-late",
+   "title": "[예시 데이터] 가상페이, 지난달 사고로 10명 정보 유출도 보도",
+   "sector": "전자금융·결제",
+   "type": "정보 유출",
+   "types": [
+    "정보 유출"
+   ],
+   "scope": "국내 금융",
+   "first_reported": "2026-01-13",
+   "first_reported_by": "예시 신문 A",
+   "first_date": "2026-01-14",
+   "last_date": "2026-01-14",
+   "entries": [
+    {
+     "id": "example-0010-1-2025-12-late",
+     "origin": "monitor",
+     "tag": "후속",
+     "title": "[예시 데이터] 가상페이, 지난달 사고로 10명 정보 유출도 보도",
+     "summary": "",
+     "impact": "",
+     "facts": [
+      {
+       "label": "대상",
+       "text": "예시 데이터입니다. 가상페이(가상)"
+      },
+      {
+       "label": "규모",
+       "text": "10명(보도)"
+      },
+      {
+       "label": "피해 내용",
+       "text": "이름·이메일(보도)"
+      },
+      {
+       "label": "경로·주체",
+       "text": "공개되지 않음"
+      }
+     ],
+     "occurred_at": null,
+     "recognized_at": null,
+     "announced_at": null,
+     "basis": "media_multi",
+     "basis_label": "독립 보도 2건 이상",
+     "verification": null,
+     "source_checked_at": null,
+     "source_check_result": null,
+     "event_key": "incident|가상페이|data_leak|2026-01",
+     "follow_up": true,
+     "reported_on": "2026-01-14",
+     "case": "2025-12-late",
+     "news": [
+      "지난달에도 해킹으로 10명 정보 유출(보도)"
+     ],
+     "sources": [
+      {
+       "name": "예시 신문 A",
+       "url": "https://news-a.example/article/0010",
+       "kind": "media",
+       "label": "보도"
+      },
+      {
+       "name": "예시 방송 B",
+       "url": "https://news-b.example/story/0010",
+       "kind": "media",
+       "label": "보도"
+      }
+     ],
+     "type": "정보 유출"
+    }
+   ]
+  },
+  {
+   "id": "inc-example-0002",
+   "title": "[예시 데이터] 가상증권 고객 정보 유출 의심",
+   "sector": "증권",
+   "type": "정보 유출",
+   "types": [
+    "정보 유출"
+   ],
+   "scope": "미분류",
+   "first_date": "2026-01-13",
+   "last_date": "2026-01-13",
+   "first_reported": "2026-01-12",
+   "first_reported_by": null,
+   "entries": [
+    {
+     "id": "example-0002-1",
+     "origin": "monitor",
+     "tag": "주의",
+     "title": "[예시 데이터] 가상증권 고객 정보 유출 의심",
+     "summary": "예시 데이터입니다. 서로 다른 예시 매체 두 곳이 같은 가상의 사건을 보도했다고 가정합니다.",
+     "impact": "예시 데이터입니다.",
+     "facts": [],
+     "occurred_at": "2026-01",
+     "recognized_at": "2026-01-12",
+     "announced_at": null,
+     "basis": "media_multi",
+     "basis_label": "독립 보도 2건 이상",
+     "verification": null,
+     "source_checked_at": null,
+     "source_check_result": null,
+     "event_key": null,
+     "follow_up": false,
+     "reported_on": "2026-01-12",
+     "case": null,
+     "news": null,
+     "sources": [
+      {
+       "name": "예시 신문 A",
+       "url": "https://news-a.example/article/0002",
+       "kind": "media",
+       "label": "보도"
+      },
+      {
+       "name": "예시 방송 B",
+       "url": "https://news-b.example/story/0002",
+       "kind": "media",
+       "label": "보도"
+      }
+     ],
+     "type": "정보 유출"
+    }
+   ]
+  },
+  {
+   "id": "inc-reg-example-0005",
+   "title": "[예시 데이터] 가상저축은행 고객 정보 유출",
+   "sector": "저축은행",
+   "type": "정보 유출",
+   "types": [
+    "정보 유출"
+   ],
+   "scope": "국내 금융",
+   "first_date": "2026-01",
+   "last_date": "2026-01",
+   "first_reported": "2026-01-12",
+   "first_reported_by": "예시 신문 A",
+   "entries": [
+    {
+     "id": "reg-example-0005",
+     "origin": "registry",
+     "tag": "",
+     "title": "[예시 데이터] 가상저축은행 고객 정보 유출",
+     "summary": "",
+     "impact": "",
+     "facts": [
+      {
+       "label": "규모",
+       "text": "예시 데이터입니다. 고객 100명(가상)"
+      }
+     ],
+     "occurred_at": "2026-01-12",
+     "recognized_at": null,
+     "announced_at": "2026-01-12",
+     "basis": "media_multi",
+     "basis_label": "독립 보도 2건 이상",
+     "verification": "복수 보도",
+     "source_checked_at": "2026-01-15",
+     "source_check_result": "일치",
+     "event_key": "incident|가상저축은행|data_leak|2026-01",
+     "follow_up": false,
+     "reported_on": null,
+     "case": null,
+     "news": null,
+     "sources": [
+      {
+       "name": "예시 신문 A",
+       "url": "https://news-a.example/article/0005",
+       "kind": "media",
+       "label": "보도"
+      },
+      {
+       "name": "news-b.example",
+       "url": "https://news-b.example/story/0005",
+       "kind": "media",
+       "label": "보도"
+      }
+     ],
+     "type": "정보 유출"
+    }
+   ]
+  },
+  {
+   "id": "inc-reg-example-0003",
+   "title": "[예시 데이터] 해외 가상거래소 자산 탈취",
+   "sector": "가상자산",
+   "type": "침해",
+   "types": [
+    "침해"
+   ],
+   "scope": "해외 금융",
+   "first_date": "2026-01",
+   "last_date": "2026-01",
+   "first_reported": "2026-01-11",
+   "first_reported_by": "예시 신문 A",
+   "entries": [
+    {
+     "id": "reg-example-0003",
+     "origin": "registry",
+     "tag": "",
+     "title": "[예시 데이터] 해외 가상거래소 자산 탈취",
+     "summary": "",
+     "impact": "",
+     "facts": [
+      {
+       "label": "규모",
+       "text": "예시 데이터입니다. 약 100만 달러(가상)"
+      }
+     ],
+     "occurred_at": "2026-01-10~11",
+     "recognized_at": null,
+     "announced_at": "2026-01",
+     "basis": "media_multi",
+     "basis_label": "독립 보도 2건 이상",
+     "verification": "복수 보도",
+     "source_checked_at": "2026-01-15",
+     "source_check_result": "일부 미확인",
+     "event_key": "incident|가상거래소|breach|2026-01",
+     "follow_up": false,
+     "reported_on": null,
+     "case": null,
+     "news": null,
+     "sources": [
+      {
+       "name": "예시 신문 A",
+       "url": "https://news-a.example/article/0003",
+       "kind": "media",
+       "label": "보도"
+      },
+      {
+       "name": "news-b.example",
+       "url": "https://news-b.example/story/0003",
+       "kind": "media",
+       "label": "보도"
+      }
+     ],
+     "type": "침해"
+    }
+   ]
+  },
+  {
+   "id": "inc-example-0006-1",
+   "title": "[예시 데이터] 가상생명 고객 정보 유출(요약 7칸)",
+   "sector": "보험",
+   "type": "정보 유출",
+   "types": [
+    "정보 유출",
+    "제재"
+   ],
+   "scope": "국내 금융",
+   "first_date": "2026-01-10",
+   "last_date": "2026-01-15",
+   "first_reported": "2026-01-10",
+   "first_reported_by": "예시 신문 A",
+   "entries": [
+    {
+     "id": "reg-example-0006",
+     "origin": "registry",
+     "tag": "",
+     "title": "[예시 데이터] 가상생명 고객 정보 유출(요약 7칸)",
+     "summary": "예시 데이터입니다. 가상생명은 고객센터 앱 외부 접근으로 고객 1200명의 이름·연락처·계좌번호가 유출됐다고 밝힘",
+     "impact": "",
+     "facts": [
+      {
+       "label": "대상",
+       "text": "예시 데이터입니다. 가상생명 고객센터 앱(가상)"
+      },
+      {
+       "label": "규모",
+       "text": "고객 1500명(가상, 2026.01.10. 발표 1200명에서 정정)\n임직원 30명(가상)"
+      },
+      {
+       "label": "피해 내용",
+       "text": "이름·연락처·계좌번호(가상)\n비밀번호 유출 없음(가상 회사 설명)"
+      },
+      {
+       "label": "경로·주체",
+       "text": "공개되지 않음"
+      },
+      {
+       "label": "당국 조치",
+       "text": "2026.01.11. 가상 당국 현장점검 착수(보도)"
+      }
+     ],
+     "occurred_at": null,
+     "recognized_at": null,
+     "announced_at": "2026-01-10",
+     "basis": "media_multi",
+     "basis_label": "독립 보도 2건 이상",
+     "verification": "복수 보도",
+     "source_checked_at": "2026-01-15",
+     "source_check_result": "일치",
+     "event_key": "incident|가상생명|data_leak|2026-01",
+     "follow_up": false,
+     "reported_on": null,
+     "case": null,
+     "news": [],
+     "sources": [
+      {
+       "name": "예시 신문 A",
+       "url": "https://news-a.example/article/0006",
+       "kind": "media",
+       "label": "보도"
+      },
+      {
+       "name": "예시 방송 B",
+       "url": "https://news-b.example/story/0006",
+       "kind": "media",
+       "label": "보도"
+      }
+     ],
+     "type": "정보 유출"
+    },
+    {
+     "id": "reg-example-0009",
+     "origin": "registry",
+     "tag": "",
+     "title": "[예시 데이터] 가상 당국, 가상생명에 과태료",
+     "summary": "",
+     "impact": "",
+     "facts": [
+      {
+       "label": "대상",
+       "text": "예시 데이터입니다. 가상생명(가상)"
+      },
+      {
+       "label": "당국 조치",
+       "text": "가상 당국 2026.01.15. 과태료 2천만원(가상)\n재발 방지 개선 명령(가상)"
+      }
+     ],
+     "occurred_at": null,
+     "recognized_at": null,
+     "announced_at": "2026-01-15",
+     "basis": "authority",
+     "basis_label": "당국 원문 포함",
+     "verification": "공식",
+     "source_checked_at": "2026-01-15",
+     "source_check_result": "일치",
+     "event_key": "regulation|가상생명|sanction|2026-01",
+     "follow_up": true,
+     "reported_on": null,
+     "case": null,
+     "news": [],
+     "sources": [
+      {
+       "name": "예시 당국 보도자료",
+       "url": "https://authority.example/press/0009",
+       "kind": "authority",
+       "label": "당국"
+      }
+     ],
+     "type": "제재"
+    },
+    {
+     "id": "example-0007-1",
+     "origin": "monitor",
+     "tag": "후속",
+     "title": "[예시 데이터] 가상생명 유출 1500명으로 정정",
+     "summary": "",
+     "impact": "",
+     "facts": [],
+     "occurred_at": null,
+     "recognized_at": null,
+     "announced_at": null,
+     "basis": "media_multi",
+     "basis_label": "독립 보도 2건 이상",
+     "verification": null,
+     "source_checked_at": null,
+     "source_check_result": null,
+     "event_key": "incident|가상생명|data_leak|2026-01",
+     "follow_up": true,
+     "reported_on": "2026-01-12",
+     "case": null,
+     "news": [
+      "고객 1500명으로 정정(가상 회사 발표)",
+      "추가 유출 여부 조사 중(가상)"
+     ],
+     "sources": [
+      {
+       "name": "예시 신문 A",
+       "url": "https://news-a.example/article/0006",
+       "kind": "media",
+       "label": "보도"
+      },
+      {
+       "name": "예시 방송 B",
+       "url": "https://news-b.example/story/0006",
+       "kind": "media",
+       "label": "보도"
+      }
+     ],
+     "type": "정보 유출"
+    },
+    {
+     "id": "example-0006-1",
+     "origin": "monitor",
+     "tag": "중요",
+     "title": "[예시 데이터] 가상생명 고객 정보 유출 보도",
+     "summary": "",
+     "impact": "",
+     "facts": [],
+     "occurred_at": null,
+     "recognized_at": null,
+     "announced_at": null,
+     "basis": "media_multi",
+     "basis_label": "독립 보도 2건 이상",
+     "verification": null,
+     "source_checked_at": null,
+     "source_check_result": null,
+     "event_key": "incident|가상생명|data_leak|2026-01",
+     "follow_up": false,
+     "reported_on": "2026-01-12",
+     "case": null,
+     "news": [],
+     "sources": [
+      {
+       "name": "예시 신문 A",
+       "url": "https://news-a.example/article/0006",
+       "kind": "media",
+       "label": "보도"
+      },
+      {
+       "name": "예시 방송 B",
+       "url": "https://news-b.example/story/0006",
+       "kind": "media",
+       "label": "보도"
+      }
+     ],
+     "type": "정보 유출"
+    }
+   ]
+  },
+  {
+   "id": "inc-reg-example-0008",
+   "title": "[예시 데이터] 가상 당국, 가상캐피탈에 과징금(요약 7칸)",
+   "sector": "기타 금융",
+   "type": "제재",
+   "types": [
+    "제재"
+   ],
+   "scope": "국내 금융",
+   "first_date": "2026-01-09",
+   "last_date": "2026-01-09",
+   "first_reported": "2026-01-09",
+   "first_reported_by": "예시 당국",
+   "entries": [
+    {
+     "id": "reg-example-0008",
+     "origin": "registry",
+     "tag": "",
+     "title": "[예시 데이터] 가상 당국, 가상캐피탈에 과징금(요약 7칸)",
+     "summary": "",
+     "impact": "",
+     "facts": [
+      {
+       "label": "대상",
+       "text": "예시 데이터입니다. 가상캐피탈(가상)"
+      },
+      {
+       "label": "당국 조치",
+       "text": "가상 당국 2026.01.09. 과징금 1억원·시정명령(가상)"
+      }
+     ],
+     "occurred_at": null,
+     "recognized_at": null,
+     "announced_at": "2026-01-09",
+     "basis": "authority",
+     "basis_label": "당국 원문 포함",
+     "verification": "공식",
+     "source_checked_at": "2026-01-15",
+     "source_check_result": "일치",
+     "event_key": "regulation|가상캐피탈|sanction|2026-01",
+     "follow_up": false,
+     "reported_on": null,
+     "case": null,
+     "news": [],
+     "sources": [
+      {
+       "name": "예시 당국 보도자료",
+       "url": "https://authority.example/press/0008",
+       "kind": "authority",
+       "label": "당국 발표"
+      }
+     ],
+     "type": "제재"
+    }
+   ]
+  },
+  {
+   "id": "inc-example-0004-1",
+   "title": "[예시 데이터] 가상카드 가맹점 정보 유출 보도",
+   "sector": "카드",
+   "type": "정보 유출",
+   "types": [
+    "정보 유출"
+   ],
+   "scope": "미분류",
+   "first_date": "2026-01-13",
+   "last_date": "2026-01-13",
+   "first_reported": null,
+   "first_reported_by": null,
+   "entries": [
+    {
+     "id": "example-0004-1",
+     "origin": "monitor",
+     "tag": "주의",
+     "title": "[예시 데이터] 가상카드 가맹점 정보 유출 보도",
+     "summary": "예시 데이터입니다. 예시 매체 한 곳만 보도했다고 가정합니다(단일 보도).",
+     "impact": "예시 데이터입니다.",
+     "facts": [],
+     "occurred_at": null,
+     "recognized_at": null,
+     "announced_at": null,
+     "basis": "media_single",
+     "basis_label": "단일 보도",
+     "verification": null,
+     "source_checked_at": null,
+     "source_check_result": null,
+     "event_key": null,
+     "follow_up": false,
+     "reported_on": "2026-01-09",
+     "case": null,
+     "news": null,
+     "sources": [
+      {
+       "name": "예시 신문 C",
+       "url": "https://news-c.example/article/0004",
+       "kind": "media",
+       "label": "보도"
+      }
+     ],
+     "type": "정보 유출"
+    }
+   ]
+  }
+ ]
+}

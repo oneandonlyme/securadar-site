@@ -1,0 +1,30 @@
+# 의존성 갱신 PR. CI(verify)를 통과한 것만 병합한다.
+# cooldown: 새 버전이 나오고 7일이 지난 뒤에 PR을 연다(공급망 사고 대비). 보안 업데이트에는 적용되지 않는다.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+      time: '09:00'
+      timezone: Asia/Seoul
+    cooldown:
+      default-days: 7
+    open-pull-requests-limit: 5
+    groups:
+      next-react:
+        patterns: ['next', 'eslint-config-next', 'react', 'react-dom', '@types/react', '@types/react-dom']
+      dev-tools:
+        dependency-type: development
+        exclude-patterns: ['eslint-config-next', '@types/react', '@types/react-dom']
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+      time: '09:00'
+      timezone: Asia/Seoul
+    cooldown:
+      default-days: 7

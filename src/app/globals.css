@@ -1,0 +1,348 @@
+@import "tailwindcss";
+
+/* 색은 토큰으로만 쓴다. 밝은·어두운 테마는 토큰 값만 바꾼다(시스템 설정 + 수동 전환). */
+:root {
+  --bg: #f3f5f8;
+  --surface: #ffffff;
+  --sunken: #eaeef3;
+  --ink: #111a26;
+  --muted: #586678;
+  --line: #d7dee7;
+  --accent: #1f43bf;
+  --accent-soft: #e5ebfa;
+  --crit: #b42323;
+  --crit-soft: #fbeaea;
+  --high: #a84a08;
+  --high-soft: #fcefe3;
+  --med: #7d5c00;
+  --med-soft: #f8f1da;
+  --low: #47637f;
+  --low-soft: #e7edf4;
+  --ok: #1b7349;
+  --ok-soft: #e2f2e9;
+  --ai: #6b3fb8;
+  --ai-soft: #f1ebfb;
+  --fill-crit-bg: #c12a31;
+  --fill-crit-ink: #ffffff;
+  --fill-high-bg: #a94a08;
+  --fill-high-ink: #ffffff;
+  --fill-med-bg: #f2d675;
+  --fill-med-ink: #3b2d00;
+  --fill-low-bg: #47637f;
+  --fill-low-ink: #ffffff;
+  --fill-high-line: transparent;
+  --fill-med-line: transparent;
+  --fill-low-line: transparent;
+  --crit-chip-bg: var(--crit-soft);
+  --crit-chip-ink: var(--crit);
+  --crit-chip-line: color-mix(in oklab, var(--crit) 30%, transparent);
+  --sans: "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", system-ui, -apple-system, sans-serif;
+  --mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0e131a;
+    --surface: #151c26;
+    --sunken: #1b2431;
+    --ink: #e4eaf2;
+    --muted: #b3c2da;
+    --line: #283445;
+    --accent: #8aa4ff;
+    --accent-soft: #203b50;
+    --crit: #ff8a84;
+    --crit-soft: #3a1b1d;
+    --high: #ffbd8c;
+    --high-soft: #452b26;
+    --med: #ffdf8a;
+    --med-soft: #40371d;
+    --low: #c3d6ed;
+    --low-soft: #24364c;
+    --ok: #9ee6b9;
+    --ok-soft: #1d3d37;
+    --ai: #dcc9ff;
+    --ai-soft: #342c53;
+    --fill-crit-bg: #a62b43;
+    --fill-crit-ink: #ffffff;
+    --fill-high-bg: #452b26;
+    --fill-high-ink: #ffbd8c;
+    --fill-high-line: #795039;
+    --fill-med-bg: #40371d;
+    --fill-med-ink: #ffdf8a;
+    --fill-med-line: #756132;
+    --fill-low-bg: #24364c;
+    --fill-low-ink: #c3d6ed;
+    --fill-low-line: #466281;
+    --crit-chip-bg: #a62b43;
+    --crit-chip-ink: #ffffff;
+    --crit-chip-line: #a62b43;
+    --field-line: #6881a7;
+    color-scheme: dark;
+  }
+}
+
+:root[data-theme="dark"] {
+  --bg: #0e131a;
+  --surface: #151c26;
+  --sunken: #1b2431;
+  --ink: #e4eaf2;
+  --muted: #b3c2da;
+  --line: #283445;
+  --accent: #8aa4ff;
+  --accent-soft: #203b50;
+  --crit: #ff8a84;
+  --crit-soft: #3a1b1d;
+  --high: #ffbd8c;
+  --high-soft: #452b26;
+  --med: #ffdf8a;
+  --med-soft: #40371d;
+  --low: #c3d6ed;
+  --low-soft: #24364c;
+  --ok: #9ee6b9;
+  --ok-soft: #1d3d37;
+  --ai: #dcc9ff;
+  --ai-soft: #342c53;
+  --fill-crit-bg: #a62b43;
+  --fill-crit-ink: #ffffff;
+  --fill-high-bg: #452b26;
+  --fill-high-ink: #ffbd8c;
+  --fill-high-line: #795039;
+  --fill-med-bg: #40371d;
+  --fill-med-ink: #ffdf8a;
+  --fill-med-line: #756132;
+  --fill-low-bg: #24364c;
+  --fill-low-ink: #c3d6ed;
+  --fill-low-line: #466281;
+  --crit-chip-bg: #a62b43;
+  --crit-chip-ink: #ffffff;
+  --crit-chip-line: #a62b43;
+  --field-line: #6881a7;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-sunken: var(--sunken);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-crit: var(--crit);
+  --color-crit-soft: var(--crit-soft);
+  --color-high: var(--high);
+  --color-high-soft: var(--high-soft);
+  --color-med: var(--med);
+  --color-med-soft: var(--med-soft);
+  --color-low: var(--low);
+  --color-low-soft: var(--low-soft);
+  --color-ok: var(--ok);
+  --color-ok-soft: var(--ok-soft);
+  --color-ai: var(--ai);
+  --color-ai-soft: var(--ai-soft);
+  --font-sans: var(--sans);
+  --font-mono: var(--mono);
+}
+
+/* 기본 요소 스타일은 base 레이어에 둬서 Tailwind 유틸리티가 덮어쓸 수 있게 한다. */
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 15px;
+    line-height: 1.65;
+    overflow-x: hidden;
+    /* 한글은 낱말(띄어쓰기) 단위로 줄을 바꾼다. 공백 없는 긴 글은 break-word가 넘침을 막고, URL·CVE 같은 긴 식별자는 .break-anywhere가 맡는다. */
+    word-break: keep-all;
+    overflow-wrap: break-word;
+  }
+
+  a {
+    color: var(--accent);
+    text-underline-offset: 2px;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+    line-height: 1.3;
+  }
+}
+
+/* 머리글 로고: 밝은 테마는 진한 글자 로고, 어두운 테마는 흰 글자 로고를 보인다(시스템 설정 + 수동 전환). */
+.brand-logo-dark {
+  display: none;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .brand-logo-light {
+    display: none;
+  }
+
+  :root:not([data-theme="light"]) .brand-logo-dark {
+    display: block;
+  }
+}
+
+:root[data-theme="dark"] .brand-logo-light {
+  display: none;
+}
+
+:root[data-theme="dark"] .brand-logo-dark {
+  display: block;
+}
+
+/* 테마 버튼 아이콘: data-theme 없음 = 시스템(모니터), light = 해, dark = 달. 보이는 한 개만 접근성 트리에 남는다. */
+.theme-icon-light,
+.theme-icon-dark {
+  display: none;
+}
+
+:root[data-theme="light"] .theme-icon-system,
+:root[data-theme="dark"] .theme-icon-system {
+  display: none;
+}
+
+:root[data-theme="light"] .theme-icon-light,
+:root[data-theme="dark"] .theme-icon-dark {
+  display: block;
+}
+
+/* 본문 캔버스·카드 색: 모든 화면의 본문 바탕(--bg)·카드/패널(--surface)·강조 표면(--sunken)·경계(--line)가 홈 값을 쓴다.
+   밝은 테마의 --surface는 홈도 #ffffff라 :root 값 그대로다. 위험도·KEV·AI 색(-soft 포함)과 글자·링크 색은 건드리지 않는다. */
+body {
+  --bg: #f8fafd;
+  --sunken: #edf3fc;
+  --line: #d9e1ee;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) body {
+    --bg: #0c1423;
+    --surface: #14203a;
+    --sunken: #1c2b4a;
+    --line: #2b3b5a;
+  }
+}
+
+:root[data-theme="dark"] body {
+  --bg: #0c1423;
+  --surface: #14203a;
+  --sunken: #1c2b4a;
+  --line: #2b3b5a;
+}
+
+/* 홈 화면 글자·강조색. `.home`이 있는 화면의 body에만 적용해 다른 화면 본문 글자 색은 그대로다.
+   공통 머리글(.site-header)은 모든 화면이 홈과 같은 색을 쓰게 같은 값을 공유한다.
+   하위 공개 화면(.public-page)도 같은 글자·강조·태그 값을 공유한다(본문 바탕·카드·경계는 위 body 블록이 모든 화면에 적용). */
+body:has(.home),
+body:has(.public-page),
+.site-header {
+  --ink: #0f1a30;
+  --muted: #4f5d75;
+  --accent: #1746c7;
+  --home-number: #1746c7;
+  --home-tag-bg: #dde9fd;
+  --home-tag-ink: #143a9e;
+  --home-kev-bg: #dde9fd;
+  --home-kev-ink: #143a9e;
+  --home-kev-line: #dde9fd;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) body:has(.home),
+  :root:not([data-theme="light"]) body:has(.public-page),
+  :root:not([data-theme="light"]) .site-header {
+    --ink: #eef3fb;
+    --muted: #b3c2da;
+    --accent: #3fd5e0;
+    --accent-soft: #203b50;
+    --home-number: #eef3fb;
+    --home-tag-bg: #243d62;
+    --home-tag-ink: #bedaff;
+    --home-kev-bg: transparent;
+    --home-kev-ink: #3fd5e0;
+    --home-kev-line: #3fd5e0;
+    --home-ai-bg: var(--ai-soft);
+    --home-ai-ink: var(--ai);
+    --home-ai-line: #615389;
+  }
+}
+
+:root[data-theme="dark"] body:has(.home),
+:root[data-theme="dark"] body:has(.public-page),
+:root[data-theme="dark"] .site-header {
+  --ink: #eef3fb;
+  --muted: #b3c2da;
+  --accent: #3fd5e0;
+  --accent-soft: #203b50;
+  --home-number: #eef3fb;
+  --home-tag-bg: #243d62;
+  --home-tag-ink: #bedaff;
+  --home-kev-bg: transparent;
+  --home-kev-ink: #3fd5e0;
+  --home-kev-line: #3fd5e0;
+  --home-ai-bg: var(--ai-soft);
+  --home-ai-ink: var(--ai);
+  --home-ai-line: #615389;
+}
+
+.home-tag {
+  white-space: nowrap;
+  border: 1px solid var(--home-tag-bg);
+  border-radius: 4px;
+  background: var(--home-tag-bg);
+  color: var(--home-tag-ink);
+  padding: 0 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 1.375rem;
+}
+
+/* AI 분석 태그: 어두운 화면만 보라색. 밝은 화면은 변수가 없어 일반 태그 색 그대로다. */
+.home-tag-ai {
+  border-color: var(--home-ai-line, var(--home-tag-bg));
+  background: var(--home-ai-bg, var(--home-tag-bg));
+  color: var(--home-ai-ink, var(--home-tag-ink));
+}
+
+.home-tag-kev {
+  border-color: var(--home-kev-line);
+  background: var(--home-kev-bg);
+  color: var(--home-kev-ink);
+}
+
+.home-meta > *:not(:last-child)::after {
+  content: "";
+  display: inline-block;
+  width: 1px;
+  height: 0.75em;
+  margin-inline: 0.625rem 0.375rem;
+  background: var(--line);
+}
+
+/* 긴 URL·CVE 목록이 폰 폭에서 가로 스크롤을 만들지 않게 한다. */
+.break-anywhere {
+  overflow-wrap: anywhere;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}

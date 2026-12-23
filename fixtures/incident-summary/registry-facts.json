@@ -1,0 +1,32 @@
+[
+ {
+  "type": "victim",
+  "value": "가상은행 인터넷뱅킹(예시 데이터)",
+  "slot": "target"
+ },
+ {
+  "type": "count",
+  "value": "고객 1500명",
+  "slot": "scale"
+ },
+ {
+  "type": "data_scope",
+  "value": "이름·연락처·계좌번호",
+  "slot": "damage"
+ },
+ {
+  "type": "technique",
+  "value": "외부 비정상 접근",
+  "slot": "path"
+ },
+ {
+  "type": "mitigation",
+  "value": "외부 접근 차단, 대상 고객 개별 통지",
+  "slot": "response"
+ },
+ {
+  "type": "count",
+  "value": "임직원 30명",
+  "slot": "scale"
+ }
+]

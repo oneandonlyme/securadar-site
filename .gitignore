@@ -1,0 +1,30 @@
+# 의존성·빌드 산출물
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# Firebase CLI 캐시·로그
+.firebase/
+firebase-debug.log*
+firebase-debug.*.log*
+
+# 로그
+*.log
+npm-debug.log*
+
+# 비밀값(만들지 않지만 실수 방지)
+.env
+.env.*
+*service-account*.json
+serviceAccount*.json
+
+
+# 내보내기 결과(매번 다시 만든다)
+data/*.json
+reports/
+exporter/**/__pycache__/
+__pycache__/
+
+.DS_Store

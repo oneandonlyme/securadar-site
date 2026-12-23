@@ -1,0 +1,69 @@
+{
+ "schema": 1,
+ "generated_at": "2026-01-15T09:00:00+09:00",
+ "days": [
+  {
+   "date": "2026-12-07",
+   "sections": [
+    {
+     "title": "오늘의 핵심",
+     "items": [
+      {
+       "text": "[예시 데이터] 가상 에이전트 도구의 권한 상승 기법 공개.",
+       "sources": [{"name": "예시 표준", "url": "https://standard.example/f"}]
+      }
+     ]
+    },
+    {
+     "title": "정책·규제",
+     "items": [
+      {
+       "text": "[예시 데이터] 가상 AI 법 시행령 입법예고",
+       "sources": [{"name": "예시 기관", "url": "https://agency.example/a"}]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-01-12",
+   "sections": [
+    {
+     "title": "이번 주 핵심",
+     "items": [
+      {
+       "text": "[예시 데이터] 가상 프레임워크의 프롬프트 인젝션 기법 추가.",
+       "sources": [
+        {"name": "예시 표준", "url": "https://standard.example/a"},
+        {"name": "예시 매체", "url": "https://news.example/d"}
+       ]
+      }
+     ]
+    },
+    {
+     "title": "연구·기법",
+     "items": [
+      {
+       "text": "[예시 데이터] 가상 에이전트 평가 연구",
+       "sources": [{"name": "예시 블로그", "url": "https://blog.example/d"}]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "date": "2026-01-05",
+   "sections": [
+    {
+     "title": "취약점",
+     "items": [
+      {
+       "text": "[예시 데이터] 가상 모델 서버 취약점 수정",
+       "sources": [{"name": "예시 매체", "url": "https://news.example/e"}]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

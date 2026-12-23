@@ -1,0 +1,74 @@
+# SecuRadar 코드 검증(CI). 비밀값을 쓰지 않고, 운영 데이터 대신 fixtures/의 예시 데이터로 빌드한다.
+name: ci
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    name: verify
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - name: 코드 가져오기
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Node 설치(.nvmrc)
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - name: Python 설치(3.14)
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.14'
+
+      - name: 의존성 설치(잠금 파일 기준)
+        run: npm ci --no-audit --no-fund
+
+      - name: 내보내기 테스트
+        run: python -m unittest discover -s exporter/tests -b
+
+      - name: 화면 필터 시험(칩 건수 = 목록 수)
+        env:
+          SITE_DATA_DIR: ${{ github.workspace }}/fixtures/site-data
+        run: npm run test:site
+
+      - name: lint
+        run: npm run lint
+
+      - name: 타입 검사
+        run: npm run typecheck
+
+      - name: 꺼진 메뉴 빌드(데이터 없음 = 다이제스트·AI·기술 동향 꺼짐, 결과에 메뉴·페이지 없음)
+        env:
+          SITE_DATA_DIR: ${{ runner.temp }}/no-data
+          NEXT_TELEMETRY_DISABLED: '1'
+        run: |
+          npm run build
+          test -f out/index.html
+          ! grep -rlE '다이제스트|보안 데일리|/digest|AI 보안|/ai-security|AI·기술 동향|/ai-tech' out
+
+      - name: 예시 데이터로 빌드
+        env:
+          SITE_DATA_DIR: ${{ github.workspace }}/fixtures/site-data
+          NEXT_TELEMETRY_DISABLED: '1'
+        run: npm run build
+
+      - name: 빌드 결과 점검(바닥글 갱신 시각·화면 내용)
+        env:
+          SITE_DATA_DIR: ${{ github.workspace }}/fixtures/site-data
+          SECURADAR_CHECK_OUT: '1'
+        run: python -m unittest discover -s scripts/tests -p 'test_built_out.py' -v
